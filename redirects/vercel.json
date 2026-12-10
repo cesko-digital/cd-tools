@@ -32,25 +32,25 @@
     },
     {
       "source": "/",
-      "destination": "https://www.cesko.digital/projekty/nezisk-digital/home",
+      "destination": "https://www.budemu.cz",
       "has": [{ "type": "host", "value": "nezisk.digital" }],
       "statusCode": 301
     },
     {
       "source": "/",
-      "destination": "https://www.cesko.digital/projekty/nezisk-digital/online-kurz-nezisk-digital",
+      "destination": "https://www.budemu.cz/kurz-pro-tymy",
       "has": [{ "type": "host", "value": "kurz.nezisk.digital" }],
       "statusCode": 302
     },
     {
       "source": "/",
-      "destination": "https://www.cesko.digital/projekty/nezisk-digital/digitalni-expert",
+      "destination": "https://www.budemu.cz/konzultace-zdarma",
       "has": [{ "type": "host", "value": "konzultace.nezisk.digital" }],
       "statusCode": 302
     },
     {
       "source": "/",
-      "destination": "https://www.cesko.digital/projekty/nezisk-digital/inspirativni-pribehy-z-kurzu-nezisk-digital",
+      "destination": "https://www.budemu.cz/pripadovky",
       "has": [{ "type": "host", "value": "inspirace.nezisk.digital" }],
       "statusCode": 302
     },
