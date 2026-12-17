@@ -143,7 +143,7 @@
     {
       "source": "/:path*",
       "destination": "https://komunita.budemu.cz/:path*",
-      "has": [{ "type": "host", "value": "diskutuj.digital" }],
+      "has": [{ "type": "host", "value": "www.diskutuj.digital" }],
       "statusCode": 301
     }
   ],
