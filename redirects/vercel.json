@@ -145,7 +145,7 @@
       "destination": "https://komunita.budemu.cz/:path*",
       "has": [{ "type": "host", "value": "diskutuj.digital" }],
       "statusCode": 301
-    },
+    }
   ],
   "rewrites": [
     {
